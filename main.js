@@ -1,7 +1,6 @@
-// The World of Music - interactive features
-// Each feature only runs on the page that contains its elements.
+// moving parts for website
 
-/* ---------- 1. Music trivia quiz (homepage) ---------- */
+/*  1. Music trivia quiz (homepage)  */
 
 function initQuiz() {
   const quizBox = document.getElementById("quiz");
@@ -111,7 +110,7 @@ function initQuiz() {
   showQuestion(false);
 }
 
-/* ---------- 2. Sortable format table (History) ---------- */
+/*  2. Sortable format table (History)  */
 
 function initSortTable() {
   const table = document.getElementById("formats-table");
@@ -139,7 +138,7 @@ function initSortTable() {
   });
 }
 
-/* ---------- 3. Genre filter (Current) ---------- */
+/*  3. Genre filter (Current)  */
 
 function initGenreFilter() {
   const select = document.getElementById("genre-filter");
@@ -163,96 +162,10 @@ function initGenreFilter() {
   applyFilter();
 }
 
-/* ---------- 4. Contact form validation ---------- */
-
-function initContactForm() {
-  const form = document.getElementById("contact-form");
-  if (!form) return;
-
-  const status = document.getElementById("form-status");
-
-  const fields = {
-    name: {
-      input: document.getElementById("name"),
-      error: document.getElementById("name-error"),
-      check: function (value) {
-        return value.trim().length >= 2 ? "" : "Please enter your name (at least 2 characters).";
-      }
-    },
-    email: {
-      input: document.getElementById("email"),
-      error: document.getElementById("email-error"),
-      check: function (value) {
-        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim())
-          ? ""
-          : "Please enter an email address like name@example.com.";
-      }
-    },
-    topic: {
-      input: document.getElementById("topic"),
-      error: document.getElementById("topic-error"),
-      check: function (value) {
-        return value ? "" : "Please choose a topic.";
-      }
-    },
-    message: {
-      input: document.getElementById("message"),
-      error: document.getElementById("message-error"),
-      check: function (value) {
-        return value.trim().length >= 10 ? "" : "Please write at least 10 characters.";
-      }
-    }
-  };
-
-  function validateField(key) {
-    const field = fields[key];
-    const message = field.check(field.input.value);
-    field.error.textContent = message;
-    field.input.setAttribute("aria-invalid", message ? "true" : "false");
-    return message === "";
-  }
-
-  // Re-check a field once the user has changed it, so errors clear as they fix them
-  Object.keys(fields).forEach(function (key) {
-    fields[key].input.addEventListener("blur", function () {
-      if (fields[key].input.getAttribute("aria-invalid") === "true") {
-        validateField(key);
-      }
-    });
-  });
-
-  form.addEventListener("submit", function (event) {
-    event.preventDefault();
-    status.className = "form-status";
-
-    let firstInvalid = null;
-    Object.keys(fields).forEach(function (key) {
-      const valid = validateField(key);
-      if (!valid && !firstInvalid) {
-        firstInvalid = fields[key].input;
-      }
-    });
-
-    if (firstInvalid) {
-      status.textContent = "Please fix the highlighted fields and try again.";
-      status.classList.add("bad");
-      firstInvalid.focus();
-      return;
-    }
-
-    // This demo checks the entries only. It does not send email yet.
-    const name = fields.name.input.value.trim();
-    status.textContent = "Thanks, " + name + "! Your message passed every check. This demo form does not send email yet.";
-    status.classList.add("ok");
-    form.reset();
-  });
-}
-
-/* ---------- Start everything ---------- */
+/*  Start everything  */
 
 document.addEventListener("DOMContentLoaded", function () {
   initQuiz();
   initSortTable();
   initGenreFilter();
-  initContactForm();
 });
