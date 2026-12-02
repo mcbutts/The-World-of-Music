@@ -473,6 +473,8 @@ textarea {
 }
 
 .person img {
+  object-fit: cover;
+  object-position: 50% 25%;
   width: 150px;
   height: 150px;
   flex-shrink: 0;
