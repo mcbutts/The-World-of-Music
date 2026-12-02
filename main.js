@@ -54,7 +54,7 @@ function initQuiz() {
       li.appendChild(button);
       optionsEl.appendChild(li);
     });
-    // Only move focus after the user acts, so the page doesn't jump on load
+
     if (moveFocus) {
       optionsEl.querySelector("button").focus();
     }
@@ -119,7 +119,7 @@ function initSortTable() {
 
   const tbody = table.querySelector("tbody");
   const status = document.getElementById("sort-status");
-  let newestFirst = false; // the table starts oldest first
+  let newestFirst = false; // oldest first
 
   button.addEventListener("click", function () {
     newestFirst = !newestFirst;
@@ -162,7 +162,7 @@ function initGenreFilter() {
   applyFilter();
 }
 
-/*  Start everything  */
+
 
 document.addEventListener("DOMContentLoaded", function () {
   initQuiz();
