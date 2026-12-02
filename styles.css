@@ -6,7 +6,7 @@
   --ink: #222222;
   --muted: #555555;
   --line: #cccccc;
-  --accent: #b5532a;
+  --accent: #000000;
   --error: #a32020;
   --ok: #2e6b40;
 }
@@ -143,7 +143,7 @@ main > section {
 }
 
 .btn:hover {
-  background: #8f3f1e;
+  background: #000000;
 }
 
 /* ---------- Homepage hero ---------- */
