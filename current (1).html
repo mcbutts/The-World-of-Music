@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Popular genres today and how streaming and social media shape what people hear.">
+  <title>The World of Music - Current</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="logo">The World of <span>Music</span></div>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="originators.html">Originators</a></li>
+        <li><a href="current.html" aria-current="page">Current</a></li>
+        <li><a href="team.html">Meet the Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section>
+      <h1>Music <em>Today</em></h1>
+      <p class="intro">Music now spreads through streaming playlists, short videos, and fan communities. A song can go from an unknown upload to a global hit in a few weeks, and artists from many countries reach listeners who never would have heard them on the radio.</p>
+    </section>
+
+    <section aria-labelledby="genres-heading">
+      <h2 id="genres-heading">Genres to explore</h2>
+      <div class="filter-bar">
+        <label for="genre-filter">Filter by genre</label>
+        <select id="genre-filter">
+          <option value="all">All genres</option>
+          <option value="hip-hop">Hip-hop and rap</option>
+          <option value="pop">Pop</option>
+          <option value="afrobeats">Afrobeats</option>
+          <option value="k-pop">K-pop</option>
+          <option value="latin">Latin pop</option>
+        </select>
+        <p id="filter-status" class="status" aria-live="polite"></p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card" data-genre="hip-hop">
+          <h3>Hip-hop and rap</h3>
+          <p>Born in New York's neighborhoods in the 1970s, hip-hop is now one of the most-streamed genres in the United States. Its focus on storytelling and beats has shaped pop, R&amp;B, and rock.</p>
+        </article>
+        <article class="card" data-genre="pop">
+          <h3>Pop</h3>
+          <p>Pop is built for broad appeal and hit singles. Today, many pop songs are shaped by short-video trends, and a dance or lyric can push a song up the charts.</p>
+        </article>
+        <article class="card" data-genre="afrobeats">
+          <h3>Afrobeats</h3>
+          <p>Afrobeats blends West African highlife and funk with hip-hop and dancehall. Its rhythms have reached listeners across Europe, the Americas, and beyond.</p>
+        </article>
+        <article class="card" data-genre="k-pop">
+          <h3>K-pop</h3>
+          <p>K-pop from South Korea combines pop, hip-hop, and dance, with tightly produced music videos. Its global fan communities are among the most active online.</p>
+        </article>
+        <article class="card" data-genre="latin">
+          <h3>Latin pop</h3>
+          <p>Latin pop mixes Spanish and Portuguese lyrics with pop, reggaeton, and regional styles. Songs in Spanish now regularly reach the top of global streaming charts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="social-heading">
+      <h2 id="social-heading">How social media changes music</h2>
+      <ul class="key-points">
+        <li><strong>Short videos can make a hit.</strong> A few seconds of a song, used in a popular video, can send listeners to the full track.</li>
+        <li><strong>Playlists shape listening.</strong> Editorial and user-made playlists introduce people to new artists every day.</li>
+        <li><strong>Fans drive discovery.</strong> Fan communities share, translate, and promote music across languages and time zones.</li>
+        <li><strong>Algorithms guess your taste.</strong> Recommendations can open new genres, but they can also keep you in a narrow loop.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="charts-heading">
+      <h2 id="charts-heading">Find new music</h2>
+      <p>Charts show what is popular right now. They are a good place to start when you want to hear what others are listening to.</p>
+      <a class="link-card" href="https://www.billboard.com/charts/hot-100/" target="_blank" rel="noopener noreferrer">
+        <strong>Billboard Hot 100</strong>: the weekly U.S. singles chart (opens in a new tab)
+      </a>
+      <a class="link-card" href="https://charts.spotify.com/" target="_blank" rel="noopener noreferrer">
+        <strong>Spotify Charts</strong>: the most-streamed songs by country and region (opens in a new tab)
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>The World of Music. Final project for Web Programming and Design.</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
