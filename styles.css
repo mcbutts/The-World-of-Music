@@ -526,6 +526,23 @@ textarea {
   margin: 0;
 }
 
+/* ---------- Footer (text only, no dark background) ---------- */
+
+.site-footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--line);
+  margin: 0 auto;
+  max-width: 1000px;
+  padding: 16px 24px 32px;
+}
+
+.site-footer p {
+  margin: 0;
+  max-width: none;
+}
+
 /* ---------- Mobile layouts (navigation stays horizontal) ---------- */
 
 @media (max-width: 768px) {
